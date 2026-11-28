@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TryHackMe/Cloud Computing Fundamentals.md",
-                "mode": "source",
+                "file": "TryHackMe.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cloud Computing Fundamentals"
+              "title": "TryHackMe"
             }
           }
         ]
@@ -189,10 +189,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "60dd8ea19335be92",
+  "active": "28daf83700bf0bbb",
   "lastOpenFiles": [
-    "TryHackMe.md",
     "TryHackMe/Cloud Computing Fundamentals.md",
+    "TryHackMe.md",
     "TryHackMe/Offensive Security Intro.md",
     "TryHackMe/Computer Types.md",
     "TryHackMe/Client-Server Basics.md",
