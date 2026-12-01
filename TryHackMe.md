@@ -8,3 +8,7 @@ Pre Security
 * [[Client-Server Basics]]
 * [[Virtualisation Basics]]
 * [[Cloud Computing Fundamentals]]
+* [[Operating Systems Introduction]]
+* [[Windows Basics]]
+* [[Linux CLI Basics]]
+* [[Windows CLI Basics]]

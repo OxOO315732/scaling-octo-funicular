@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0b2efdb6243b56d9",
+        "id": "1ddc3f24d480e323",
         "type": "tabs",
         "children": [
           {
-            "id": "28daf83700bf0bbb",
+            "id": "9302163fcf9eff92",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -179,20 +179,24 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "bases:Create new base": false
     }
   },
-  "active": "28daf83700bf0bbb",
+  "active": "60dd8ea19335be92",
   "lastOpenFiles": [
-    "TryHackMe/Cloud Computing Fundamentals.md",
+    "TryHackMe/Windows CLI Basics.md",
     "TryHackMe.md",
+    "TryHackMe/Linux CLI Basics.md",
+    "TryHackMe/Windows Basics.md",
+    "TryHackMe/Operating Systems Introduction.md",
+    "TryHackMe/Cloud Computing Fundamentals.md",
     "TryHackMe/Offensive Security Intro.md",
     "TryHackMe/Computer Types.md",
     "TryHackMe/Client-Server Basics.md",
@@ -206,7 +210,6 @@
     "Books/TSCM/ST 500 Пиранья_Руководство по эксплуатации.pdf",
     "TryHackMe/Careers in Cyber.md",
     "TryHackMe/Inside a Computer System.md",
-    "Untitled.md",
     "TryHackMe",
     "TryHackMe/Defensive Security Intro.md"
   ]
