@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TryHackMe/Python Simple Demo.md",
+                "file": "TryHackMe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Python Simple Demo"
+              "title": "TryHackMe"
             }
           }
         ]
@@ -189,8 +189,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "60dd8ea19335be92",
+  "active": "f2642d39fc21dc78",
   "lastOpenFiles": [
+    "TryHackMe/JavaScript Simple Demo.md",
     "TryHackMe.md",
     "TryHackMe/Python Simple Demo.md",
     "TryHackMe/Data Encoding.md",
