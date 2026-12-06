@@ -13,3 +13,6 @@ Pre Security
 * [[Linux CLI Basics]]
 * [[Windows CLI Basics]]
 * [[Operating System Security]]
+* [[Data Representation]]
+* [[Data Encoding]]
+* [[Python Simple Demo]]
