@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "TryHackMe.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -191,6 +191,9 @@
   },
   "active": "f2642d39fc21dc78",
   "lastOpenFiles": [
+    "Books/ISO/iso-mek-27000-2018.pdf",
+    "Books/ISO/iso-mek-27001-2022.pdf",
+    "Books/ISO",
     "Untitled.md",
     "TryHackMe.md",
     "Books/TSCM/00d4f8a92d8c79522872bb872e67aa19eba05ee97f10c5abe2f1301a28823ea0_optim.pdf",
@@ -217,7 +220,6 @@
     "Books/TSCM/ST 500 Пиранья_Руководство по эксплуатации.pdf",
     "TryHackMe/Careers in Cyber.md",
     "TryHackMe/Inside a Computer System.md",
-    "TryHackMe",
     "TryHackMe/Defensive Security Intro.md"
   ]
 }
