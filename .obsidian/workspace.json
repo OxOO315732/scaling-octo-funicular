@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TryHackMe.md",
-                "mode": "preview",
+                "file": "Database SQL Basics.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TryHackMe"
+              "title": "Database SQL Basics"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "0802c192ab589f76",
@@ -191,11 +192,20 @@
   },
   "active": "f2642d39fc21dc78",
   "lastOpenFiles": [
+    "TryHackMe.md",
+    "Database SQL Basics.md",
+    "CTF.md",
+    "writeup/Forensics.md",
+    "writeup/CyberEDU - call-me-pliz.md",
+    "writeup",
+    "images/Pasted image 20261212163402.png",
+    "images/Pasted image 20261212164701.png",
+    "images/Pasted image 20261212163948.png",
+    "images",
     "Books/ISO/iso-mek-27000-2018.pdf",
     "Books/ISO/iso-mek-27001-2022.pdf",
     "Books/ISO",
     "Untitled.md",
-    "TryHackMe.md",
     "Books/TSCM/00d4f8a92d8c79522872bb872e67aa19eba05ee97f10c5abe2f1301a28823ea0_optim.pdf",
     "TryHackMe/JavaScript Simple Demo.md",
     "TryHackMe/Python Simple Demo.md",
@@ -215,9 +225,6 @@
     "Books/TSCM/nr_2000.pdf",
     "Books/TSCM/k18.pdf",
     "Books/TSCM/bug hunter pro.pdf",
-    "Books/TSCM/руководство по эксплуатации.pdf",
-    "Books/TSCM/st_301_spider_user_manual (1).pdf",
-    "Books/TSCM/ST 500 Пиранья_Руководство по эксплуатации.pdf",
     "TryHackMe/Careers in Cyber.md",
     "TryHackMe/Inside a Computer System.md",
     "TryHackMe/Defensive Security Intro.md"

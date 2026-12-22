@@ -17,3 +17,4 @@ Pre Security
 * [[Data Encoding]]
 * [[Python Simple Demo]]
 * [[JavaScript Simple Demo]]
+* [[Database SQL Basics]]
